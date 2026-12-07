@@ -1,0 +1,21 @@
+{
+  "name": "wm-agentes-master",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": [],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "wm-agentes-master-db",
+      "database_id": "efdae6a7-1b7e-425c-ad54-501b06e4e2d0"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "triggers": {
+    "crons": [
+      "5 * * * *"
+    ]
+  }
+}
