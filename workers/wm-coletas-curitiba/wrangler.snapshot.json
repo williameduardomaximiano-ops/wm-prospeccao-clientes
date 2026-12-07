@@ -1,0 +1,21 @@
+{
+  "name": "wm-coletas-curitiba",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": [],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "wm-coletas-curitiba-db",
+      "database_id": "630fd5b6-09c9-4a56-9ea7-9773b967b19b"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "triggers": {
+    "crons": [
+      "15 * * * *"
+    ]
+  }
+}
