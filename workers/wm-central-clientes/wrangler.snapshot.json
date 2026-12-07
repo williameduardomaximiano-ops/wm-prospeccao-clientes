@@ -1,0 +1,23 @@
+{
+  "name": "wm-central-clientes",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-18",
+  "compatibility_flags": [],
+  "d1_databases": [
+    {
+      "binding": "COLETAS_READ",
+      "database_name": "wm-coletas-curitiba-db",
+      "database_id": "630fd5b6-09c9-4a56-9ea7-9773b967b19b"
+    },
+    {
+      "binding": "DB",
+      "database_name": "wm-central-clientes-db",
+      "database_id": "59593434-1299-433f-adda-27c806357a14"
+    },
+    {
+      "binding": "MASTER_READ",
+      "database_name": "wm-agentes-master-db",
+      "database_id": "efdae6a7-1b7e-425c-ad54-501b06e4e2d0"
+    }
+  ]
+}
